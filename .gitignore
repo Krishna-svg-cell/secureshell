@@ -1,0 +1,10 @@
+node_modules/
+client/dist/
+server/data/
+*.db
+*.db.tmp
+.secret
+.env
+.DS_Store
+e2e-report/
+test-results/
